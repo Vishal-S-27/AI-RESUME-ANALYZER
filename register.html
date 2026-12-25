@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>User Registration</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>AI Resume Analyzer</h1>
+
+    <p>Create Your Account</p>
+
+</header>
+
+<nav>
+
+    <a href="index.html">Home</a>
+
+    <a href="login.html">Login</a>
+
+</nav>
+
+<div class="container">
+
+<div class="card">
+
+<h2 style="text-align: center;">User Registration</h2>
+
+<form action="register.php"
+      method="POST"
+      onsubmit="return validateRegisterForm();">
+
+<label for="fullname">
+
+Full Name
+
+</label>
+
+<input
+type="text"
+id="fullname"
+name="fullname"
+placeholder="Enter your full name"
+required>
+
+<label for="email">
+
+Email Address
+
+</label>
+
+<input
+type="email"
+id="email"
+name="email"
+placeholder="Enter your email"
+required>
+
+<label for="password">
+
+Password
+
+</label>
+
+<input
+type="password"
+id="password"
+name="password"
+placeholder="Enter password"
+required>
+
+<button
+type="button"
+onclick="togglePassword('password')">
+
+Show / Hide Password
+
+</button>
+
+<br><br>
+
+<label for="confirmPassword">
+
+Confirm Password
+
+</label>
+
+<input
+type="password"
+id="confirmPassword"
+name="confirmPassword"
+placeholder="Confirm password"
+required>
+
+<button
+type="button"
+onclick="togglePassword('confirmPassword')">
+
+Show / Hide Password
+
+</button>
+
+<br><br>
+
+<button type="submit">
+
+Register
+
+</button>
+
+</form>
+
+<br>
+
+<p style="text-align: center;">
+
+Already have an account?
+
+<a href="login.html">
+
+Login Here
+
+</a>
+
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+&copy; 2026 AI Resume Analyzer
+
+</p>
+
+</footer>
+
+</body>
+
+</html>

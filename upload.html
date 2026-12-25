@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Upload Resume</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>AI Resume Analyzer</h1>
+
+    <p>Upload Your Resume</p>
+
+</header>
+
+<nav>
+
+    <a href="dashboard.php">Dashboard</a>
+
+    <a href="logout.php"
+       onclick="return confirmLogout();">
+
+        Logout
+
+    </a>
+
+</nav>
+
+<div class="container">
+
+<div class="card">
+
+<h2 style="text-align: center;">Upload Resume</h2>
+
+<p>
+
+Upload your resume in PDF or DOCX format.
+
+</p>
+
+<br>
+
+<form
+action="upload.php"
+method="POST"
+enctype="multipart/form-data"
+onsubmit="return validateUploadForm();">
+
+<label for="resume">
+
+Choose Resume
+
+</label>
+
+<input
+type="file"
+id="resume"
+name="resume"
+accept=".pdf,.docx"
+required>
+
+<br>
+
+<button type="submit">
+
+Upload Resume
+
+</button>
+
+</form>
+
+</div>
+
+<div class="card">
+
+<h2 style="text-align: center;">Instructions</h2>
+
+<ul>
+
+<li>Upload only PDF or DOCX files.</li>
+
+<li>Maximum file size: 5 MB.</li>
+
+<li>Your resume will be analyzed automatically.</li>
+
+<li>The analysis may take a few seconds.</li>
+
+<li>The results will include Resume Score and ATS Score.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+&copy; 2026 AI Resume Analyzer
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
